@@ -1,0 +1,612 @@
+body, html {
+    height: 100%;
+}
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color:palevioletred;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: white;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: black;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+
+/* The hero image */
+.hero-image {
+  /* Use "linear-gradient" to add a darken background effect to the image (photographer.jpg). This will make the text easier to read */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("home-sec.jpg");
+
+  /* Set a specific height */
+  height: 90%;
+  width: 100%;
+
+  /* Position and center the image to scale nicely on all screens */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+/* Place text in the middle of the image */
+.hero-text {
+  text-align: center;
+  font-weight: bold;
+  font-size: larger;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+.hero-text button {
+  border: pink;
+  outline: 0;
+  display: inline-block;
+  padding: 10px 25px;
+  color: white;
+  border-radius: 20px;
+  background-color:palevioletred;
+  text-align: center;
+  cursor: pointer;
+  
+}
+.hero-text button:hover{
+    background-color:crimson;
+}
+.about-section{
+  background-color: #fff0f5;
+}
+.about-section h2{
+    text-align: center;
+    font-size: 40px;
+    text-decoration: underline;
+
+    
+    
+    
+}
+.about-section p {
+    text-align: center;
+    font-weight: bold;
+    line-height: 30px;
+    font-size: 20px;
+    
+}
+
+    
+.card-heading{
+    text-align: center;
+    font-size: 18px;
+    text-decoration: none;
+
+
+}
+.container h3{
+  color: black;
+  font-weight: bolder;
+}
+.container p{
+  font-weight: bold;
+  color:grey;
+}
+.container p:hover{
+  color:crimson;
+}
+.card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      max-width: 350px;
+      width: 100%;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+
+    
+  .cards-container {
+  display: flex; /* Make the container a flex container */
+  flex-direction: row; /* Arrange items horizontally */
+  flex-wrap: wrap; /* Allow items to wrap to the next row */
+  justify-content: space-around; /* Distribute space around items */
+  /* Optional: Add gap for spacing between cards */
+  gap: 20px;
+}
+
+.card {
+  /* Basic card styling */
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 300px; /* Set a default width for each card */
+  box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+.btn{
+    background-color: rgb(228, 27, 94);
+    color: white;
+    border-radius: 5px;
+    font-size: 15px;
+    size: 2px;
+}
+
+.testimonial-section {
+  padding: 60px 20px;
+  background-color: #fff0f5;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color:black;
+  margin-bottom: 40px;
+}
+
+.testimonials-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.testimonial-card {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 300px;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+.testimonial-text {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 15px;
+}
+.testimonial-text:hover{
+  color:black ;
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.testimonial-user img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.testimonial-user h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #c2185b;
+}
+
+.testimonial-user small {
+  color: #777;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .testimonials-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+ /* Container that holds both sections side by side */
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  background-color: #f5f5f5;
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+}
+
+/* Style for each individual section */
+.address-section,
+.contact-section {
+  flex: 1 1 45%; /* 45% width with flexibility */
+  background-color: #ffffff;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* Responsive: stack sections on small screens */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .address-section,
+  .contact-section {
+    flex: 1 1 100%;
+  }
+}
+
+
+/* Ice Cream Theme Address Section */
+.address-section {
+  max-width: 450px;
+  margin: auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #fff5f7, #ffe6f0); /* soft pink tones */
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(255, 182, 193, 0.3);
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  text-align: center;
+  
+}
+
+.address-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+   /* strawberry color */
+}
+
+.address-details {
+  font-size: 1rem;
+  line-height: 1.6;
+  color:black;
+  margin-bottom: 20px;
+}
+
+.address-details a {
+  color: #ff69b4;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.address-details a:hover {
+  text-decoration: underline;
+}
+
+/* Copy Button */
+.copy-btn {
+  background: #ffb6c1;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 182, 193, 0.4);
+}
+
+.copy-btn:hover {
+  background: crimson;
+  transform: scale(1.05);
+}
+
+/* Copy Message */
+.copy-msg {
+  display: none;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #28a745;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .address-section {
+    padding: 15px;
+  }
+
+  .address-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .address-details {
+    font-size: 0.95rem;
+  }
+
+  .copy-btn {
+    width: 100%;
+    padding: 12px;
+  }
+}
+/* Ice Cream Theme Contact Section */
+.contact-section {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #fff5f7, #ffe6f0); /* pastel pink gradient */
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(255, 182, 193, 0.3);
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  
+}
+
+.contact-section h2 {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #c2185b;
+  /* strawberry pink */
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color:black;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 80%;
+  padding: 10px;
+  border: 2px solid #ffd6e0;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #fffafc;
+  transition: border-color 0.3s ease, transform 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #ff69b4;
+  transform: scale(1.02);
+}
+
+/* Textarea Height */
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Submit Button */
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background: #ffb6c1;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 182, 193, 0.4);
+}
+
+.btn-submit:hover {
+  background: crimson;
+  transform: scale(1.05);
+}
+
+/* Success & Error Messages */
+.success-message,
+.error-message {
+  display: none;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+}
+
+.success-message {
+  background: #d4edda;
+  color: #155724;
+}
+
+.error-message {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 15px;
+  }
+
+  .contact-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.95rem;
+  }
+}
+/* Footer Styling */
+.icecream-footer {
+  background: linear-gradient(135deg, #fff5f7, #ffe6f0);
+  border-top: 2px solid #ffb6c1;
+  padding: 30px 20px 10px;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  color: #6b4f4f;
+}
+
+/* Container Layout */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 100%;
+  margin: auto;
+}
+
+/* Column Styles */
+.footer-container div {
+  flex: 1;
+  min-width: 250px;
+}
+
+/* Headings */
+.footer-container h3 {
+  color: black;
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+
+/* Links */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #ff69b4;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: crimson;
+  text-decoration: underline;
+}
+
+/* Contact Info */
+.footer-contact p,
+.footer-about p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.footer-contact a {
+  color: #ff69b4;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  text-decoration: underline;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #6b4f4f;
+  border-top: 1px solid #ffb6c1;
+  padding-top: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links ul {
+    display: inline-block;
+  }
+}
+/* Popup Background */
+.popup {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 182, 193, 0.7); /* pastel pink overlay */
+  justify-content: center;
+  align-items: center;
+}
+
+/* Popup Box */
+.popup-content {
+  background: linear-gradient(135deg, #fff5f7, #ffe6f0);
+  padding: 20px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(255, 105, 180, 0.3);
+  border: 2px solid #ffb6c1;
+  width: 300px;
+  animation: popIn 0.3s ease;
+}
+
+.popup-content h3 {
+  color: #d1477d;
+  margin-bottom: 10px;
+}
+
+.popup-content p {
+  color: #6b4f4f;
+  font-size: 0.95rem;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: black;
+  font-weight: bold;
+}
+
+.close-btn:hover {
+  color: #d1477d;
+}
+
+/* Animation */
+@keyframes popIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

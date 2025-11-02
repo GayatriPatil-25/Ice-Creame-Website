@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Creame Parlour</title>
+    <link rel="stylesheet" href="ice.css">
+</head>
+
+<body>
+<div id="mySidenav" class="sidenav">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#flavours">Flavours</a>
+  <a href="#testimonial-section">Testimonials</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Creamy Delights</span>
+
+    <div class="hero-image">
+  <div class="hero-text">
+    <h1>Creamy <span style="color:rgb(228, 27, 94)">Dream</span></h1>
+    <p>Ice cream is a popular frozen dessert enjoyed worldwide</p>
+    <button id="button">Order Now</button>
+  </div>
+</div>
+
+<section id="about">
+    <div class="about-section">
+    <h2>*About <span style="color:rgb(228, 27, 94)">Us*</span></h2>
+    <p>Homemade ice cream is often made with a base of boiled custard. <br>The mix, with flavorings, is poured into a canister surrounded with ice and salt or a refrigerator unit. The contents of the canister are agitated by means of a hand crank or electric motor until the ice cream is softly frozen.<br> The ice cream is usually allowed to harden further in a freezer.
+        Ice cream is a popular frozen dessert made from dairy products like milk and cream, sweeteners, flavorings, and sometimes fruits, nuts, or other additions. </p>
+    </div>
+    
+</section>
+<section id="flavours">
+  <div class="card-heading">
+    <h2>*Our  <span style="color:rgb(228, 27, 94)">Flavours*</span> </h2>
+    <div class="cards-container">
+   <div class="card">
+  <img src="vanilla.jpg">
+  <div class="container">
+    <h3>Vanilla</h3>
+    <p>Vanilla ice cream is a classic dessert enjoyed worldwide
+    </p>
+    <button class="btn">Taste Me</button>
+  </div>
+</div>
+<div class="card">
+  <img src="strawberry1.jpg">
+  <div class="container">
+    <h3>Strawberry</h3>
+    <p>Strawberry ice cream is a classic dessert made with fresh strawberries or strawberry flavoring, blended with cream, sugar, and vanilla</p>
+    <button class="btn">Taste Me</button>
+  </div>
+</div>
+<div class="card">
+  <img src="butterscotch.jpg">
+  <div class="container">
+    <h3>Butterscotch</h3>
+    <p>This no-churn ice cream is made with homemade butterscotch sauce, whipping cream and condensed milk</p>
+    <button class="btn">Taste Me</button>
+  </div>
+</div>
+<div class="card">
+  <img src="chocklate1.jpg">
+  <div class="container">
+    <h3>Chocolate</h3>
+    <p>It typically consists of a creamy base (often dairy-based) infused with chocolate flavor, which can be achieved through cocoa powder, chocolate liquor, or melted chocolate</p>
+    <button class="btn">Taste Me</button>
+  </div>
+</div>
+<div class="card">
+  <img src="pista.jpg">
+  <div class="container">
+     <h3>Pistachio</h3>
+    <p>Pistachio ice cream or pistachio nut ice cream is an ice cream flavor made with pistachio nuts or flavoring</p>
+    <button class="btn">Taste Me</button>
+  </div>
+</div>
+<div class="card">
+  <img src="caremel.jpg">
+  <div class="container">
+    <h3>Caremel</h3>
+    <p>This process creates a rich, smooth, and creamy texture with a sweet and slightly nutty flavor profile.</p>
+    <button class="btn">Taste Me</button>
+  </div>
+</div>
+<div class="card">
+  <img src="fruit.jpg">
+  <div class="container">
+    <h3>Fruity</h3>
+    <p>It can be made with a variety of fruits, including strawberries, mangoes, peaches, and even blended fruits like banana for a creamy texture</p>
+    <button class="btn">Taste Me</button>
+  </div>
+</div>
+    </div>
+  </div>
+  
+</section>
+<section id="testimonial-section" class="testimonial-section">
+  
+  <h2 class="section-title">What Our  <span style="color: #c2185b;" > Customers Say!</span></h2>
+  
+  <div class="testimonials-container">
+    <!-- Testimonial 1 -->
+    <div class="testimonial-card">
+      <p class="testimonial-text">"The chocolate fudge swirl is pure happiness in a cone. So creamy and rich!"</p>
+      <div class="testimonial-user">
+        <img src="https://i.pravatar.cc/60?img=21" alt="Customer" />
+        <div>
+          <h4>Payal Patil.</h4>
+          <small>Ice Cream Lover</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div class="testimonial-card">
+      <p class="testimonial-text">"Their mango sorbet is the perfect treat for summer. Refreshing and delicious!"</p>
+      <div class="testimonial-user">
+        <img src="https://i.pravatar.cc/60?img=44" alt="Customer" />
+        <div>
+          <h4>Gayatri Patil.</h4>
+          <small>Foodie</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonial 3 -->
+    <div class="testimonial-card">
+      <p class="testimonial-text">"Even the vegan options taste amazing. I’m hooked on the almond caramel scoop."</p>
+      <div class="testimonial-user">
+        <img src="https://i.pravatar.cc/60?img=8" alt="Customer" />
+        <div>
+          <h4>Esha Mahajan.</h4>
+          <small>Vegan Dessert Fan</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ <section id="contact" class="contact-container">
+  <div class="address-section">
+    <h2>Our<span style="color: #c2185b;">  Office</span></h2>
+    <div class="address-details" id="addressText">
+      1234 Elm Street<br>
+      Springfield, IL 62704<br>
+      United States<br>
+      📞 (123) 456-7890<br>
+      📧 <a href="mailto:contact@example.com">contact@example.com</a><br>
+      🗺️ <a href="https://maps.google.com?q=1234+Elm+Street+Springfield+IL" target="_blank">View on Map</a>
+    </div>
+    <button class="copy-btn" onclick="copyAddress()">Copy Address</button>
+    <div class="copy-msg" id="copyMsg">Address copied!</div>
+  </div>
+
+  <div class="contact-section">
+    <h2>Contact <span style="color: black;">Us</span></h2>
+    <form id="contactForm">
+      <div class="form-group">
+        <label for="name">Name *</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <button id=" submit" type="submit" class="btn-submit">Send Message</button>
+      <div class="success-message" id="successMessage">Thank you! Your message has been sent.</div>
+      <div class="error-message" id="errorMessage">Please fill in all fields correctly.</div>
+      <!-- Popup -->
+<div id="popupMessage" class="popup">
+  <div class="popup-content">
+    <span id="closePopup" class="close-btn">&times;</span>
+    <h3>🍦 Thank You!</h3>
+    <p>Your message has been sent successfully.</p>
+  </div>
+</div>
+
+    </form>
+  </div>
+</section>
+
+<footer class="icecream-footer">
+  <div class="footer-container">
+    <!-- About Section -->
+    <div class="footer-about">
+      <h3>🍦 Sweet Treats</h3>
+      <p>Serving happiness in every scoop! We use only the freshest ingredients to bring you the sweetest ice cream experience.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Flavors</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>📍 1234 Sweet Street, Dessert City</p>
+      <p>📞 (123) 456-7890</p>
+      <p>📧 <a href="mailto:info@sweettreats.com">info@sweettreats.com</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Sweet Treats Ice Cream. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+
+   
+    
+<script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "250px";
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+}
+
+  document.getElementById("button").addEventListener("click",()=>{
+    alert("Redirecting to Order");
+  });
+   function copyAddress() {
+      const address = document.getElementById("addressText").innerText;
+      navigator.clipboard.writeText(address).then(() => {
+        const msg = document.getElementById("copyMsg");
+        msg.style.display = 'block';
+        setTimeout(() => {
+          msg.style.display = 'none';
+        }, 2000);
+      });
+    }
+
+ 
+
+        
+    // Contact Form Submission with Popup
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  let name = document.getElementById("name").value.trim();
+  let email = document.getElementById("email").value.trim();
+  let message = document.getElementById("message").value.trim();
+
+  if (name && validateEmail(email) && message) {
+    // Show popup
+    document.getElementById("popupMessage").style.display = "flex";
+    // Reset form
+    document.getElementById("contactForm").reset();
+  } else {
+    alert("Please Enter all fields correctly.");
+  }
+});
+
+// Close popup on click
+document.getElementById("closePopup").addEventListener("click", function () {
+  document.getElementById("popupMessage").style.display = "none";
+});
+
+// Close popup when clicking outside the box
+window.addEventListener("click", function (e) {
+  let popup = document.getElementById("popupMessage");
+  if (e.target === popup) {
+    popup.style.display = "none";
+  }
+});
+
+// Email validation function
+function validateEmail(email) {
+  let pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  return pattern.test(email);
+}
+
+
+</script>
+</body>
+</html>
